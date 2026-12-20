@@ -303,8 +303,6 @@ pip install -r requirements.txt
 The LLM phases save progress to CSV and resume from it, so a rate-limit stop does not lose
 completed work. A full run rebuilds `data/processed/`, the embeddings and all outputs.
 
-## Credits
+## Data
 
-The background photo in the presentation is "Garage tools collection" by Nenad Stojkovic,
-used under CC BY 2.0, via Wikimedia Commons. All data is synthetic and provided by the
-Calibo AI Academy for this use case.
+All data is synthetic and provided by the Calibo AI Academy for this use case.
