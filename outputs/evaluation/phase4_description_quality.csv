@@ -1,0 +1,6 @@
+Dataset,Total Rows,Missing Original Descriptions,Empty Cleaned Descriptions,Valid Cleaned Descriptions
+Catalogue,15351,0,0,15351
+Training,153939,0,0,153939
+Validation,32563,0,0,32563
+Testing,33551,0,0,33551
+Pending,25000,0,0,25000

@@ -1,0 +1,19 @@
+Metric,Value
+Total Catalogue Records,15351
+Total Order Lines,250000
+Total Customer Mappings,4252
+Total Gold Set Records,1000
+Matched Records,225000
+Pending Records,25000
+Unknown Status Records,0
+Eligible Historical Records,220053
+Excluded Historical Records,4947
+Unique Catalogue SKUs,15351
+Unique Historical SKUs,14072
+Repeated Descriptions,12295
+Descriptions Linked to Multiple SKUs,1969
+Conflicting Customer Mappings,1
+Inconsistent Historical Orders,0
+Training Records,153939
+Validation Records,32563
+Testing Records,33551

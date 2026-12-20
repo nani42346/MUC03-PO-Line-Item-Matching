@@ -1,0 +1,4 @@
+Evidence Rank,Potential Challenge,Affected Records,Percentage,Evidence Basis
+1,Identical descriptions linked to multiple SKUs,9070,5.8919442116682585,Share of labelled training lines
+2,Catalogue attribute missingness,2898,3.146374829001368,Share of selected catalogue attribute cells
+3,Very short customer descriptions,2864,1.860477202008588,Share of non-empty training descriptions

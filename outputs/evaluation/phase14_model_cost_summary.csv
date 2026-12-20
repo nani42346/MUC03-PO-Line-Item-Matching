@@ -1,0 +1,5 @@
+Component,API_Cost_INR,Cost_Status
+Gemini attribute extraction,,Not calculated: actual billing rate or usage data unavailable
+TF-IDF candidate generation,0.0,No external API charge in local execution
+Sentence Transformer embeddings,0.0,No external API charge in local execution
+CatBoost ranking model,0.0,No external API charge in local execution

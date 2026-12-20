@@ -1,0 +1,13 @@
+attribute,model,evaluated_records,accuracy,not_stated_records,hallucinations,hallucination_rate
+product_type,Gemini,2,0.0,0,0,
+product_type,Qwen,2,0.0,0,0,
+material,Gemini,2,0.0,0,0,
+material,Qwen,2,0.0,0,0,
+size,Gemini,2,50.0,0,0,
+size,Qwen,2,50.0,0,0,
+length,Gemini,2,0.0,2,0,0.0
+length,Qwen,2,0.0,2,0,0.0
+grade,Gemini,2,0.0,1,0,0.0
+grade,Qwen,2,0.0,1,0,0.0
+finish,Gemini,2,0.0,2,1,50.0
+finish,Qwen,2,0.0,2,0,0.0

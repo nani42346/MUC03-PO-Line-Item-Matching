@@ -1,0 +1,9 @@
+Metric,Value
+model,gemini-3.5-flash-lite
+total_selected_descriptions,1000
+successful_extractions,492
+failed_extractions,508
+pending_extractions,0
+unique_training_descriptions,128604
+suspicious_extractions,2
+attributes,"['product_type', 'material', 'size', 'length', 'grade', 'finish']"

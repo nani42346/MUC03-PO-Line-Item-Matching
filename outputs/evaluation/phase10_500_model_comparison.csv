@@ -1,0 +1,8 @@
+Metric,Qwen 2.5:3B,Gemini 3.5 Flash-Lite
+Mean Attribute Accuracy,29.429735234215887,46.23217922606924
+Hallucination Rate,6.792002396437837,6.182956971038761
+Mean Processing Time,3.2298970881154854,2.194376333198077
+Median Processing Time,3.220798249996733,1.9526312000234611
+Completed Records,488,491
+Six-Attribute Exact Match Accuracy,0.0,4.684317718940937
+"Assumed API Cost per 1,000 Lines",₹0 API cost; hardware/electricity excluded,Depends on API billing tier

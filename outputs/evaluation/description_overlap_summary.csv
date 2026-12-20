@@ -1,0 +1,4 @@
+Comparison,Shared Descriptions,Overlap Percentage
+Training vs Validation,3706,12.32
+Training vs Testing,3799,12.24
+Validation vs Testing,1704,5.49

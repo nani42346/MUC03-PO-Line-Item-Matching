@@ -1,0 +1,4 @@
+line_id,raw_description,product_type,material,size,length,grade,finish,local_status,local_time_sec,local_error,model
+L3179136,"SHT MTL SCR, #10, X.5"", PAN HEAD PHILLIPS, STL, UNPLATED",NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,failed,6.744518799998332,500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate,qwen2.5:3b
+L3166522,"HCS, GR 8, X1"", 1/4-20, CS, PLN",NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,failed,182.05481820000568,"HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=180)",qwen2.5:3b
+L3158442,"Hx Cap Screw, X5"", Zn, 3/8""-16, Alloy Stl, Gr 8",NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,failed,182.07898019999266,"HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=180)",qwen2.5:3b

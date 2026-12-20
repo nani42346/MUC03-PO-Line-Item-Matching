@@ -1,0 +1,36 @@
+
+MUC03 – PO Line Item Matching
+PHASE 5 – MATCHING CHALLENGE ANALYSIS
+
+Training records: 153939
+Non-empty training descriptions: 153939
+
+Very short descriptions (2 words or fewer):
+2864 (1.86%)
+
+Unique labelled customer descriptions:
+128604
+
+Descriptions linked to multiple SKUs:
+1304 (1.01%)
+
+Training lines using ambiguous descriptions:
+9070
+
+Catalogue exact matching-text duplicates linked to multiple SKUs:
+0
+
+Similar catalogue pairs in sample (token similarity >= 0.50):
+19148
+
+Missing selected catalogue attribute cells:
+2898
+(3.15%)
+
+Unique customer-only vocabulary terms:
+4849
+
+NOTE:
+These are descriptive data-quality and matching-difficulty indicators.
+They do not prove model error rates or identify verified root causes.
+Review the associated examples before making business conclusions.

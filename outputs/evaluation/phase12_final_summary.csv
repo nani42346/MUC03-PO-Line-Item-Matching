@@ -1,0 +1,16 @@
+Metric,Value
+selected_model,Hybrid CatBoost
+calibration_method,Platt Scaling
+confidence_threshold,0.6448717451436493
+automatic_matching_enabled,True
+target_wrong_match_rate_percent,2.0
+test_total_eligible_lines,33551
+test_auto_matched_lines,2427
+test_human_review_lines,31124
+test_automation_coverage_percent,7.233763524187059
+test_correct_auto_matches,2398
+test_incorrect_auto_matches,29
+test_wrong_match_rate_percent,1.1948908117016894
+test_wilson_upper_95_percent,1.7108006155743796
+test_target_status,SUPPORTED – TEST RESULTS MEET THE 2% TARGET
+test_used_for_threshold_selection,False

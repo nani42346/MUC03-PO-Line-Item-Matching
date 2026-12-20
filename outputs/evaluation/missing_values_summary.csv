@@ -1,0 +1,37 @@
+Dataset,Column,Missing Values,Missing Percentage
+Catalogue,sku,0,0.0
+Catalogue,category,0,0.0
+Catalogue,subcategory,0,0.0
+Catalogue,product_type,0,0.0
+Catalogue,description,0,0.0
+Catalogue,price_inr,0,0.0
+Catalogue,material,0,0.0
+Catalogue,grade,269,1.75
+Catalogue,finish,471,3.07
+Catalogue,size,36,0.23
+Catalogue,length,2122,13.82
+Catalogue,pack_qty,0,0.0
+Catalogue,unit_system,126,0.82
+Order Lines,line_id,0,0.0
+Order Lines,order_id,0,0.0
+Order Lines,order_date,0,0.0
+Order Lines,branch,0,0.0
+Order Lines,customer_id,0,0.0
+Order Lines,customer_segment,0,0.0
+Order Lines,raw_description,0,0.0
+Order Lines,qty,0,0.0
+Order Lines,status,0,0.0
+Order Lines,matched_sku,25000,10.0
+Order Lines,entry_time_sec,25000,10.0
+Order Lines,wrong_shipment,25000,10.0
+Customer Cross Reference,customer_id,0,0.0
+Customer Cross Reference,customer_part_no,0,0.0
+Customer Cross Reference,sku,0,0.0
+Attribute Gold Set,line_id,0,0.0
+Attribute Gold Set,raw_description,0,0.0
+Attribute Gold Set,gold_product_type,0,0.0
+Attribute Gold Set,gold_material,0,0.0
+Attribute Gold Set,gold_size,0,0.0
+Attribute Gold Set,gold_length,0,0.0
+Attribute Gold Set,gold_grade,0,0.0
+Attribute Gold Set,gold_finish,0,0.0

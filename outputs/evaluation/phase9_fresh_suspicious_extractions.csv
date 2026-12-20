@@ -1,0 +1,3 @@
+description_id,raw_description_clean,product_type,material,size,length,grade,finish,extraction_status,error_message,suspicious_reason
+82,urgent - o rign -034 90a sil box 100,o ring,silicone,-034,,90A,,success,,Possible hardness value placed in grade
+269,"o-ring, 90a, -025, viton",o-ring,viton,-025,,90a,,success,,Possible hardness value placed in grade

@@ -1,0 +1,6 @@
+Dataset,Rows,Columns
+Catalogue,15351,30
+Training,153939,23
+Validation,32563,22
+Testing,33551,22
+Pending,25000,18

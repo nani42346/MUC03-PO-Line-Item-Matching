@@ -1,0 +1,21 @@
+[
+    "tfidf_score",
+    "embedding_score",
+    "tfidf_rank",
+    "embedding_rank",
+    "selected_by_both",
+    "candidate_source_tfidf",
+    "candidate_source_embedding",
+    "catalogue_text_length",
+    "description_length",
+    "description_word_count",
+    "product_type_match",
+    "material_match",
+    "size_match",
+    "length_match",
+    "grade_match",
+    "finish_match",
+    "attribute_match_count",
+    "attribute_available_count",
+    "attribute_match_ratio"
+]

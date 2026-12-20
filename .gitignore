@@ -1,0 +1,42 @@
+# ---- Secrets ----
+.env
+.env.*
+!.env.example
+
+# ---- Python / Jupyter ----
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+catboost_info/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+~$*
+
+# ---- Regenerated data (rebuilt by the notebook from data/raw) ----
+data/processed/
+
+# ---- Models: keep only the small final-pipeline artifacts ----
+models/embeddings/
+models/saved_models/phase6_*
+models/saved_models/phase7_*
+
+# ---- Evaluation outputs: keep summary tables, drop large row-level dumps ----
+outputs/evaluation/phase11_train_candidate_features.csv
+outputs/evaluation/phase11_validation_candidate_features.csv
+outputs/evaluation/phase5_similar_catalogue_pairs.csv
+outputs/evaluation/phase*_incorrect_top1_matches.csv
+
+# ---- Predictions: keep the final deliverable and the LLM comparison evidence ----
+outputs/predictions/*
+!outputs/predictions/*MUC03_Pending_Predictions.csv
+!outputs/predictions/phase9_500_gemini_results.csv
+!outputs/predictions/phase10_500_qwen_results.csv
+!outputs/predictions/phase10_500_comparison_results.csv

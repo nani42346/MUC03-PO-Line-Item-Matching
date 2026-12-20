@@ -1,0 +1,6 @@
+Dataset,Before Cleaning,After Cleaning,Rows Preserved
+Catalogue,15351,15351,True
+Training,153939,153939,True
+Validation,32563,32563,True
+Testing,33551,33551,True
+Pending,25000,25000,True

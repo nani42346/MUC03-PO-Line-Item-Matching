@@ -1,0 +1,3 @@
+Method,Records,Top-1 Accuracy (%),Top-5 Accuracy (%)
+TF-IDF Ranking,32563,40.16521819242699,67.04849061818628
+Sentence Embedding Ranking,32563,19.22427294782422,36.94069956699321

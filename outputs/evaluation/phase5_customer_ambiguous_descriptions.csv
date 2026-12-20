@@ -1,0 +1,198 @@
+customer_id,raw_description_clean,Order_Line_Count,Unique_SKU_Count,SKU_List
+C21121,safety glasses anti-scratch pc amber,9,2,SKU1092866 | SKU1092870
+C21121,sfty glasses anti-scratch pc amber,9,2,SKU1092866 | SKU1092870
+C21121,"safety specs, anti-scratch, pc, amber",7,2,SKU1092866 | SKU1092870
+C20440,safety glasses anti-scratch pc amber,6,2,SKU1092866 | SKU1092870
+C20440,specs safety anti-scratch pc amber,6,2,SKU1092866 | SKU1092870
+C20654,safety glasses anti-fog pc clear,6,2,SKU1092721 | SKU1092732
+C20654,specs safety anti-scratch pc amber,6,2,SKU1092866 | SKU1092870
+C20654,"specs safety, anti-scratch, pc, amber",6,2,SKU1092866 | SKU1092870
+C21121,specs safety anti-scratch pc amber,6,2,SKU1092866 | SKU1092870
+C20440,specs safety anti-fog pc clear,5,2,SKU1092721 | SKU1092732
+C21121,specs safety anti-fog pc clear,5,2,SKU1092721 | SKU1092732
+C21171,safety glasses anti-scratch pc amber,5,2,SKU1092866 | SKU1092870
+C20654,safety glasses anti-scratch pc amber,4,3,SKU1092866 | SKU1092870 | SKU1092882
+C21121,safety glasses anti-fog pc clear,4,2,SKU1092727 | SKU1092732
+C21121,"safety glasses, anti-fog, pc, clear",4,2,SKU1092721 | SKU1092732
+C21121,"safety specs, anti-fog, pc, clear",4,2,SKU1092721 | SKU1092732
+C21121,"specs safety, anti-fog, pc, clear",4,2,SKU1092721 | SKU1092732
+C21314,specs safety anti-scratch pc amber,4,2,SKU1092866 | SKU1092870
+C21321,specs safety anti-scratch pc amber,4,2,SKU1092866 | SKU1092870
+C20290,"safety glasses, anti-fog, pc",3,3,SKU1092732 | SKU1092848 | SKU1092922
+C20654,sfty glasses anti-scratch pc,3,3,SKU1092811 | SKU1092866 | SKU1092925
+C20782,sfty glasses anti-fog pc,3,3,SKU1092778 | SKU1092844 | SKU1092858
+C21121,"specs safety, anti-fog, pc",3,3,SKU1092721 | SKU1092732 | SKU1092913
+C20088,safety glasses anti-scratch pc amber,3,2,SKU1092866 | SKU1092870
+C20290,"sfty glasses, anti-scratch, pc, amber",3,2,SKU1092866 | SKU1092870
+C20290,specs safety anti-scratch pc,3,2,SKU1092866 | SKU1092925
+C20361,ring term 16-14 awg nylon blue,3,2,SKU1093564 | SKU1093574
+C20361,safety specs anti-fog pc clear,3,2,SKU1092721 | SKU1092732
+C20361,"sfty glasses, anti-fog, pc, clear",3,2,SKU1092721 | SKU1092732
+C20440,safety specs anti-scratch pc amber,3,2,SKU1092866 | SKU1092870
+C20450,sfty glasses anti-scratch pc amber,3,2,SKU1092866 | SKU1092870
+C20654,safety specs anti-scratch pc,3,2,SKU1092745 | SKU1092866
+C20654,"sfty glasses, anti-fog, pc, clear",3,2,SKU1092721 | SKU1092732
+C20654,"specs safety, anti-fog, pc, clear",3,2,SKU1092721 | SKU1092732
+C20755,specs safety anti-scratch pc,3,2,SKU1092866 | SKU1092882
+C20782,safety glasses anti-scratch pc,3,2,SKU1092866 | SKU1092941
+C20782,sfty glasses anti-scratch pc indoor/outdoor,3,2,SKU1092925 | SKU1092941
+C20782,specs safety anti-fog pc smoke,3,2,SKU1092778 | SKU1092788
+C21022,"safety glasses, anti-scratch, pc, amber",3,2,SKU1092866 | SKU1092870
+C21022,specs safety anti-scratch pc amber,3,2,SKU1092866 | SKU1092870
+C21121,"safety glasses, anti-scratch, pc, amber",3,2,SKU1092866 | SKU1092882
+C21121,safety specs amber pc anti-scratch,3,2,SKU1092866 | SKU1092870
+C21121,safety specs anti-fog pc amber,3,2,SKU1092844 | SKU1092858
+C21121,safety specs anti-fog pc clear,3,2,SKU1092721 | SKU1092732
+C21121,safety specs clear anti-fog pc,3,2,SKU1092721 | SKU1092732
+C21121,"sfty glasses, anti-fog, pc",3,2,SKU1092721 | SKU1092788
+C21121,"sfty glasses, anti-fog, pc, clear",3,2,SKU1092721 | SKU1092732
+C21121,"sfty glasses, anti-fog, pc, smoke",3,2,SKU1092778 | SKU1092788
+C21126,safety glasses anti-scratch pc amber,3,2,SKU1092866 | SKU1092870
+C21209,ring term 16-14 awg nyl red,3,2,SKU1093530 | SKU1093536
+C20015,"safety specs, anti-scratch, pc, amber",2,2,SKU1092866 | SKU1092870
+C20015,specs safety anti-scratch pc,2,2,SKU1092756 | SKU1092866
+C20029,"specs safety, anti-scratch, pc",2,2,SKU1092745 | SKU1092866
+C20039,"sfty glasses, anti-scratch, pc, amber",2,2,SKU1092866 | SKU1092870
+C20050,safety glasses anti-fog pc clear,2,2,SKU1092721 | SKU1092732
+C20050,safety glasses pc clear,2,2,SKU1092732 | SKU1092756
+C20088,"safety specs, anti-fog, pc, clear",2,2,SKU1092721 | SKU1092732
+C20107,safety specs anti-scratch pc amber,2,2,SKU1092866 | SKU1092870
+C20115,sfty glasses anti-scratch pc amber,2,2,SKU1092866 | SKU1092870
+C20169,"specs safety, pc, clear",2,2,SKU1092721 | SKU1092745
+C20210,sfty glasses anti-fog pc,2,2,SKU1092721 | SKU1092913
+C20235,sfty glasses anti-fog pc clear,2,2,SKU1092721 | SKU1092732
+C20248,sfty glasses amber pc anti-scratch,2,2,SKU1092866 | SKU1092870
+C20271,specs safety anti-fog pc clear,2,2,SKU1092721 | SKU1092732
+C20290,flapdisc 115 mm alox,2,2,SKU1091952 | SKU1091977
+C20290,"heat shrink butt splice, blue",2,2,SKU1093478 | SKU1093694
+C20290,ring term nyl,2,2,SKU1093424 | SKU1093703
+C20290,safety glasses anti-fog pc,2,2,SKU1092732 | SKU1092913
+C20290,safety glasses anti-fog pc clear,2,2,SKU1092721 | SKU1092732
+C20290,safety specs anti-fog pc,2,2,SKU1092732 | SKU1092844
+C20290,safety specs anti-fog pc clear,2,2,SKU1092721 | SKU1092732
+C20290,"safety specs, anti-scratch, pc, amber",2,2,SKU1092866 | SKU1092870
+C20290,sfty glasses anti-fog pc,2,2,SKU1092844 | SKU1092922
+C20290,sfty glasses anti-scratch pc,2,2,SKU1092866 | SKU1092870
+C20290,sfty glasses pc amber,2,2,SKU1092870 | SKU1092894
+C20290,specs safety anti-fog pc,2,2,SKU1092913 | SKU1092922
+C20290,"specs safety, anti-fog, pc, smoke",2,2,SKU1092788 | SKU1092795
+C20319,sfty glasses anti-fog pc,2,2,SKU1092844 | SKU1092913
+C20323,safety specs anti-scratch pc amber,2,2,SKU1092866 | SKU1092870
+C20360,heat shrink butt splice nylon yellow,2,2,SKU1093516 | SKU1093725
+C20361,safety glasses anti-fog pc,2,2,SKU1092732 | SKU1092788
+C20361,safety specs amber anti-scratch pc,2,2,SKU1092866 | SKU1092870
+C20361,"safety specs, anti-scratch, pc, indoor/outdoor",2,2,SKU1092934 | SKU1092941
+C20361,sfty glasses pc amber anti-scratch,2,2,SKU1092866 | SKU1092870
+C20361,"sfty glasses, anti-fog/anti-scratch, pc, clear",2,2,SKU1092757 | SKU1092776
+C20361,specs safety anti-scratch pc amber,2,2,SKU1092866 | SKU1092870
+C20364,safety glasses anti-fog clear,2,2,SKU1092721 | SKU1092732
+C20367,safety specs pc smoke,2,2,SKU1092788 | SKU1092802
+C20378,sfty glasses anti-fog pc clear,2,2,SKU1092727 | SKU1092732
+C20380,safety glasses anti-fog pc clear,2,2,SKU1092721 | SKU1092732
+C20410,sfty glasses anti-fog pc amber,2,2,SKU1092848 | SKU1092858
+C20422,safety glasses anti-fog pc clear,2,2,SKU1092721 | SKU1092732
+C20440,"kindly send sfty glasses, anti-fog/anti-scratch, pc, clear",2,2,SKU1092764 | SKU1092776
+C20440,"safety glasses, anti-fog/anti-scratch, pc",2,2,SKU1092831 | SKU1092957
+C20440,"safety specs, anti-fog, pc, smoke",2,2,SKU1092788 | SKU1092795
+C20440,sfty glasses anti-fog pc clear,2,2,SKU1092721 | SKU1092732
+C20440,"sfty glasses, pc, amber",2,2,SKU1092844 | SKU1092866
+C20450,"drill, 4 mm, cobalt",2,2,SKU1090545 | SKU1090558
+C20450,jobber drill 22/64 in co,2,2,SKU1090393 | SKU1090402
+C20450,safety glasses anti-fog pc clear,2,2,SKU1092721 | SKU1092732
+C20450,"safety glasses, anti-scratch, pc, amber",2,2,SKU1092866 | SKU1092882
+C20450,safety specs anti-scratch amber,2,2,SKU1092866 | SKU1092870
+C20450,sfty glasses amber anti-scratch pc,2,2,SKU1092866 | SKU1092870
+C20450,sfty glasses anti-fog pc clear,2,2,SKU1092721 | SKU1092732
+C20450,sfty glasses anti-scratch pc clear,2,2,SKU1092741 | SKU1092756
+C20450,"specs safety, anti-scratch, pc",2,2,SKU1092741 | SKU1092866
+C20472,heat shrink butt splice nylon yellow,2,2,SKU1093516 | SKU1093725
+C20541,"safety glasses, anti-scratch, pc, amber",2,2,SKU1092866 | SKU1092870
+C20560,"safety specs, anti-scratch, pc, amber",2,2,SKU1092866 | SKU1092870
+C20592,"specs safety, anti-scratch, pc, amber",2,2,SKU1092866 | SKU1092870
+C20604,"safety specs, anti-scratch, pc",2,2,SKU1092756 | SKU1092941
+C20604,sfty glasses anti-scratch pc amber,2,2,SKU1092866 | SKU1092870
+C20617,safety glasses anti-fog/anti-scratch pc indoor/outdoor,2,2,SKU1092957 | SKU1092960
+C20620,"safety specs, anti-fog/anti-scratch, pc, clear",2,2,SKU1092757 | SKU1092764
+C20623,specs safety anti-scratch pc indoor/outdoor,2,2,SKU1092925 | SKU1092941
+C20628,sfty glasses pc anti-fog,2,2,SKU1092732 | SKU1092844
+C20654,safety glasses anti-fog clear,2,2,SKU1092721 | SKU1092732
+C20654,safety specs anti-fog pc smoke,2,2,SKU1092788 | SKU1092795
+C20654,safety specs anti-fog/anti-scratch pc clear,2,2,SKU1092757 | SKU1092776
+C20654,safety specs pc,2,2,SKU1092866 | SKU1092941
+C20654,"safety specs, anti-fog, pc",2,2,SKU1092732 | SKU1092778
+C20654,sfty glasses anti-fog/anti-scratch pc clear,2,2,SKU1092757 | SKU1092776
+C20654,specs safety anti-fog pc clear,2,2,SKU1092727 | SKU1092732
+C20654,specs safety anti-scratch pc,2,2,SKU1092816 | SKU1092866
+C20654,specs safety pc clear anti-fog,2,2,SKU1092721 | SKU1092727
+C20654,"specs safety, anti-scratch, pc",2,2,SKU1092756 | SKU1092811
+C20676,sfty glasses pc amber,2,2,SKU1092866 | SKU1092894
+C20755,req safety glasses anti-fog pc clear,2,2,SKU1092721 | SKU1092732
+C20755,safety specs anti-scratch pc amber,2,2,SKU1092866 | SKU1092870
+C20782,ring term 16-14 awg nyl,2,2,SKU1093598 | SKU1093605
+C20782,"ring term, 12-10 awg, nyl",2,2,SKU1093668 | SKU1093703
+C20782,safety glasses anti-fog pc,2,2,SKU1092732 | SKU1092913
+C20782,safety glasses anti-fog pc clear,2,2,SKU1092721 | SKU1092732
+C20782,safety glasses anti-fog/anti-scratch pc clear,2,2,SKU1092757 | SKU1092776
+C20782,safety glasses anti-scratch pc clear,2,2,SKU1092745 | SKU1092756
+C20782,"safety glasses, anti-fog/anti-scratch, pc",2,2,SKU1092776 | SKU1092831
+C20782,"safety glasses, anti-scratch, pc",2,2,SKU1092756 | SKU1092941
+C20782,safety specs anti-fog pc,2,2,SKU1092721 | SKU1092732
+C20782,safety specs anti-fog pc clear,2,2,SKU1092721 | SKU1092732
+C20782,sfty glasses anti-fog/anti-scratch pc,2,2,SKU1092764 | SKU1092960
+C20782,sfty glasses pc,2,2,SKU1092816 | SKU1092822
+C20782,specs safety anti-fog pc clear,2,2,SKU1092721 | SKU1092732
+C20782,specs safety anti-scratch amber pc,2,2,SKU1092866 | SKU1092870
+C20782,"specs safety, anti-fog, pc",2,2,SKU1092727 | SKU1092732
+C20787,"safety specs, pc, clear",2,2,SKU1092764 | SKU1092776
+C20792,nitrile gloves m 8 mil nitrile,2,2,SKU1092516 | SKU1092525
+C20820,safety specs anti-fog pc clear,2,2,SKU1092721 | SKU1092732
+C20823,specs safety anti-scratch pc amber,2,2,SKU1092866 | SKU1092870
+C20952,"safety specs, anti-scratch, pc, amber",2,2,SKU1092866 | SKU1092870
+C20952,"specs safety, anti-scratch, pc",2,2,SKU1092866 | SKU1092941
+C20963,safety glasses pc amber anti-scratch,2,2,SKU1092866 | SKU1092870
+C21001,"sfty glasses, anti-fog, pc, amber",2,2,SKU1092844 | SKU1092858
+C21011,safety glasses anti-scratch pc amber,2,2,SKU1092866 | SKU1092870
+C21018,safety specs amber,2,2,SKU1092866 | SKU1092870
+C21018,safety specs anti-scratch pc amber,2,2,SKU1092866 | SKU1092870
+C21022,"ring term, 16-14 awg",2,2,SKU1093564 | SKU1093598
+C21022,safety glasses anti-fog pc clear,2,2,SKU1092721 | SKU1092732
+C21022,safety glasses anti-scratch pc,2,2,SKU1092866 | SKU1092925
+C21022,"sfty glasses, anti-fog",2,2,SKU1092721 | SKU1092732
+C21022,"sfty glasses, pc, amber",2,2,SKU1092858 | SKU1092866
+C21085,safety glasses anti-scratch pc,2,2,SKU1092870 | SKU1092941
+C21085,specs safety anti-fog pc clear,2,2,SKU1092721 | SKU1092732
+C21095,safety specs anti-fog pc,2,2,SKU1092721 | SKU1092788
+C21095,safety specs anti-fog pc indoor/outdoor,2,2,SKU1092905 | SKU1092913
+C21098,sfty glasses anti-scratch pc indoor/outdoor,2,2,SKU1092925 | SKU1092941
+C21121,ring term 22-18 awg nylon blue,2,2,SKU1093457 | SKU1093470
+C21121,safety glasses anti-fog/anti-scratch pc indoor/outdoor,2,2,SKU1092948 | SKU1092960
+C21121,safety glasses anti-fog/anti-scratch pc smoke,2,2,SKU1092831 | SKU1092836
+C21121,"safety glasses, pc, clear",2,2,SKU1092721 | SKU1092732
+C21121,"safety specs, anti-scratch, pc",2,2,SKU1092756 | SKU1092870
+C21121,"safety specs, pc, amber",2,2,SKU1092866 | SKU1092870
+C21121,sfty glasses pc anti-fog clear,2,2,SKU1092721 | SKU1092732
+C21121,"sfty glasses, anti-fog, pc, indoor/outdoor",2,2,SKU1092913 | SKU1092922
+C21121,"sfty glasses, pc, amber",2,2,SKU1092858 | SKU1092870
+C21121,specs safety clear anti-fog pc,2,2,SKU1092721 | SKU1092732
+C21126,"safety specs, anti-fog, pc, clear",2,2,SKU1092727 | SKU1092732
+C21126,sfty glasses anti-fog pc clear,2,2,SKU1092721 | SKU1092732
+C21126,specs safety anti-fog pc clear,2,2,SKU1092721 | SKU1092732
+C21128,"sfty glasses, anti-fog, pc, clear",2,2,SKU1092721 | SKU1092732
+C21129,safety specs anti-fog/anti-scratch pc,2,2,SKU1092957 | SKU1092960
+C21152,"specs safety, anti-fog, pc, clear",2,2,SKU1092721 | SKU1092732
+C21189,specs safety anti-fog pc clear,2,2,SKU1092721 | SKU1092732
+C21209,safety glasses anti-fog/anti-scratch pc clear,2,2,SKU1092764 | SKU1092776
+C21209,"safety glasses, anti-fog, pc",2,2,SKU1092844 | SKU1092913
+C21209,"sfty glasses, anti-fog, pc",2,2,SKU1092721 | SKU1092732
+C21209,"sfty glasses, anti-fog, pc, clear",2,2,SKU1092721 | SKU1092732
+C21209,specs safety anti-scratch pc,2,2,SKU1092811 | SKU1092866
+C21209,"specs safety, anti-fog, pc, clear",2,2,SKU1092727 | SKU1092732
+C21222,sfty glasses anti-scratch pc smoke,2,2,SKU1092802 | SKU1092811
+C21279,safety specs anti-scratch pc amber,2,2,SKU1092866 | SKU1092882
+C21284,"safety specs, anti-scratch, pc, amber",2,2,SKU1092866 | SKU1092870
+C21303,safety specs anti-scratch pc,2,2,SKU1092866 | SKU1092882
+C21314,safety glasses anti-fog pc,2,2,SKU1092721 | SKU1092848
+C21330,safety specs anti-fog pc clear,2,2,SKU1092721 | SKU1092732
+C21417,specs safety anti-fog pc clear,2,2,SKU1092721 | SKU1092732
+C21490,safety glasses anti-fog pc clear,2,2,SKU1092721 | SKU1092732
+C21491,specs safety anti-scratch,2,2,SKU1092866 | SKU1092934

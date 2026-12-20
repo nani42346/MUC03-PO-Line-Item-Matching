@@ -1,0 +1,6 @@
+Potential Challenge,Evidence Count,Evidence Percentage,Measurement
+Very short customer descriptions,2864,1.86,Training descriptions with 2 or fewer words
+Identical descriptions linked to multiple SKUs,9070,5.89,Training lines using ambiguous descriptions
+Catalogue attribute missingness,2898,3.15,Missing values across selected catalogue attribute cells
+Similar catalogue products,19148,,Similar SKU pairs in the sample with token similarity >= 0.50
+Customer-only vocabulary,4849,,Unique customer words absent from catalogue vocabulary

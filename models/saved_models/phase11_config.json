@@ -1,0 +1,47 @@
+{
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "top_k": 5,
+    "random_state": 42,
+    "best_catboost_config": {
+        "iterations": 1000,
+        "depth": 8,
+        "learning_rate": 0.03
+    },
+    "catalogue_attribute_mapping": {
+        "product_type": "product_type",
+        "material": "material",
+        "size": "size",
+        "length": "length",
+        "grade": "grade",
+        "finish": "finish"
+    },
+    "attribute_columns": [
+        "product_type",
+        "material",
+        "size",
+        "length",
+        "grade",
+        "finish"
+    ],
+    "feature_columns": [
+        "tfidf_score",
+        "embedding_score",
+        "tfidf_rank",
+        "embedding_rank",
+        "selected_by_both",
+        "candidate_source_tfidf",
+        "candidate_source_embedding",
+        "catalogue_text_length",
+        "description_length",
+        "description_word_count",
+        "product_type_match",
+        "material_match",
+        "size_match",
+        "length_match",
+        "grade_match",
+        "finish_match",
+        "attribute_match_count",
+        "attribute_available_count",
+        "attribute_match_ratio"
+    ]
+}

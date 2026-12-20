@@ -1,0 +1,5 @@
+Dataset,Rows,Columns
+Catalogue,15351,13
+Order Lines,250000,12
+Customer Cross Reference,4252,3
+Attribute Gold Set,1000,8

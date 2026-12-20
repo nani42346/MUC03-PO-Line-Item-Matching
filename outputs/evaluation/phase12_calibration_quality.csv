@@ -1,0 +1,3 @@
+Score Type,Brier Score
+Raw CatBoost,0.12461450750041898
+Calibrated Confidence,0.046481234275278144

@@ -1,0 +1,4 @@
+Method,Total Records,Correct SKU Found,Candidate Recall (%)
+TF-IDF Top-5,32563,21833,67.04849061818628
+Embedding Top-5,32563,12029,36.94069956699321
+Combined Candidate Pool,32563,22595,69.38856984921536

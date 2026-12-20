@@ -1,0 +1,11 @@
+{
+    "selected_model": "Hybrid CatBoost",
+    "confidence_calibration": "Platt Scaling",
+    "confidence_threshold": 0.6448717451436493,
+    "automatic_matching_enabled": true,
+    "target_wrong_match_rate": 0.02,
+    "minimum_validation_auto_matches": 100,
+    "wilson_confidence_level": 0.95,
+    "validation_calibration_fraction": 0.5,
+    "test_data_used_for_threshold_selection": false
+}

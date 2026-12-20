@@ -1,0 +1,4 @@
+Method,Records,Top-1 Accuracy (%),Top-5 Accuracy (%),Configuration
+CatBoost Config 1,32563,41.71605810275466,67.34637471977398,"{""iterations"": 500, ""depth"": 4, ""learning_rate"": 0.05}"
+CatBoost Config 2,32563,43.331388385591005,67.39858121180481,"{""iterations"": 800, ""depth"": 6, ""learning_rate"": 0.05}"
+CatBoost Config 3,32563,43.66305315849277,67.38015539108805,"{""iterations"": 1000, ""depth"": 8, ""learning_rate"": 0.03}"

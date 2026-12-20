@@ -1,0 +1,13 @@
+Metric,Value,Unit,Evidence
+Total pending PO lines,25000,Lines,Measured
+Automatically routed lines,101,Lines,Measured
+Human-review lines,24899,Lines,Measured
+Automation coverage,0.4,%,Measured
+Human-review workload,99.6,%,Measured
+Historical mean manual entry time,117.62,Seconds per line,Measured
+Estimated hours saved on pending batch,3.3,Hours,Estimated
+Estimated remaining human workload,813.53,Hours,Estimated
+Average monthly order volume,41666.67,Lines,Measured historical average
+Estimated monthly hours saved,5.5,Hours,Estimated
+Estimated monthly human workload,1355.89,Hours,Estimated
+Estimated monthly Gemini cost,Not available,INR,Not calculated: actual billing rate or usage data unavailable
